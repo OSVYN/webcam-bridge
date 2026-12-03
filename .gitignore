@@ -1,0 +1,31 @@
+# ---- Android ----
+android/.gradle/
+android/build/
+android/app/build/
+android/captures/
+android/local.properties
+android/.idea/
+android/*.iml
+android/app/*.iml
+android/.kotlin/
+*.apk
+*.aab
+*.keystore
+!debug.keystore
+
+# ---- Python / Windows app ----
+windows/.venv/
+windows/venv/
+windows/**/__pycache__/
+windows/**/*.pyc
+windows/.pytest_cache/
+windows/build/
+windows/dist/
+windows/*.egg-info/
+windows/.wicam_config.json
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+*.log
+.vscode/

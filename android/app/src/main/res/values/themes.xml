@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Base application theme. Compose drives all UI colours via MaterialTheme;
+      this XML theme only provides a dark window background to avoid a white
+      flash on launch and to set system bar colours.
+    -->
+    <style name="Theme.WiCam" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/wicam_black</item>
+        <item name="android:statusBarColor">@color/wicam_black</item>
+        <item name="android:navigationBarColor">@color/wicam_black</item>
+        <item name="android:colorPrimary">@color/wicam_blue</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

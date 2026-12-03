@@ -1,0 +1,19 @@
+# WiCam desktop (Windows) runtime dependencies.
+# Python 3.11+ (tested on 3.11–3.13).
+
+# GUI
+PySide6>=6.6,<6.9
+
+# Video decode (libav / FFmpeg bindings). Bundles FFmpeg; no system install
+# needed for decoding the RTSP stream.
+av>=11,<14
+
+# Frame buffers / preview conversion
+numpy>=1.24
+
+# mDNS / DNS-SD discovery of phones on the LAN
+zeroconf>=0.130
+
+# Windows virtual camera output (Method B). Requires OBS Studio installed so
+# the "OBS Virtual Camera" device exists. Harmless to install on other OSes.
+pyvirtualcam>=0.11
