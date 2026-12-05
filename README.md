@@ -62,7 +62,7 @@ trade-off table are in [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
 ## Repository layout
 
 ```
-WiCam/
+webcam-bridge/
 ├── android/     # Kotlin + Jetpack Compose + CameraX app (Gradle)
 ├── windows/     # Python + PySide6 + PyAV desktop app
 ├── docs/        # architecture, protocol, OBS, build & troubleshooting guides
